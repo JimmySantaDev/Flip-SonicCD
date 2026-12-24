@@ -1,0 +1,2 @@
+# upstream launcher | name on the Flip's Ports list | box art
+Sonic CD.sh | Sonic CD | soniccd/cover.png
